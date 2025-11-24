@@ -9,6 +9,7 @@ public class Main {
         String result = analyzer.checkOrder();
         System.out.println("Результат: " + result);
         
+        //1
         int[] decimals = analyzer.getDecimals();
         System.out.print("Десятичные: ");
         for (int num : decimals) {
